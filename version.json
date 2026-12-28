@@ -1,23 +1,20 @@
 {
   "v1": {
-    "versionCode": 76,
-    "versionName": "1.66",
-    "apkUrl": "https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.66-v2.36/KOBACINE-V1.a
-pk",
-    "sha256": "f9ebbc273244b13407a30b244c1d71f4c46839bbf4ac9b587c7ddb166cc46854",
-    "tamanho": 24388559,
-    "changelog": "• Atualizador remoto: o app avisa sozinho quando sair versão 
-nova\n• Correções e melhorias de estabilidade",
+    "versionCode": 77,
+    "versionName": "1.67",
+    "apkUrl": "https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.67-v2.37/KOBACINE-V1.apk",
+    "sha256": "a631826c9b112c8d29fa5d7fa8755bdb3dc27d52910b457d78bd765690fd2adc",
+    "tamanho": 24230115,
+    "changelog": "• Aviso na cartinha: selinho quando tiver versão nova esperando\n• Correções e melhorias de estabilidade",
     "obrigatoria": false
   },
   "v2": {
-    "versionCode": 76,
-    "versionName": "2.36",
-    "apkUrl": 
-"https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.66-v2.36/KOBACINE-V2.apk",
-    "sha256": "4230debac4ee91f0eeb6c7815170f6fe8c7fbf28fe4b5c2efc0b002b7dbfd1ce",
-    "tamanho": 24388527,
-    "changelog": "• Atualizador remoto: o app avisa sozinho quando sair versão nova\n• Correções e melhorias de estabilidade",
+    "versionCode": 77,
+    "versionName": "2.37",
+    "apkUrl": "https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.67-v2.37/KOBACINE-V2.apk",
+    "sha256": "982b9fbc110ea17de8e912c93a005da25ef42445678b402405b461bf441fed32",
+    "tamanho": 24230119,
+    "changelog": "• Aviso na cartinha: selinho quando tiver versão nova esperando\n• Correções e melhorias de estabilidade",
     "obrigatoria": false
   }
 }
