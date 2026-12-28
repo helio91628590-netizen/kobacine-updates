@@ -1,20 +1,20 @@
 {
   "v1": {
-    "versionCode": 77,
-    "versionName": "1.67",
-    "apkUrl": "https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.67-v2.37/KOBACINE-V1.apk",
-    "sha256": "a631826c9b112c8d29fa5d7fa8755bdb3dc27d52910b457d78bd765690fd2adc",
-    "tamanho": 24230115,
-    "changelog": "• Aviso na cartinha: selinho quando tiver versão nova esperando\n• Correções e melhorias de estabilidade",
+    "versionCode": 78,
+    "versionName": "1.68",
+    "apkUrl": "https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.68-v2.38/KOBACINE-V1.apk",
+    "sha256": "8573853f3629326162f19c698df26e5f502098e3a8866fc82387f76233ed4d43",
+    "tamanho": 25048156,
+    "changelog": "• Aviso de atualização cabendo na tela, com os botões sempre visíveis e texto rolável\n• Cartinhas lidas viram envelopinho aberto\n• Correções e melhorias de estabilidade",
     "obrigatoria": false
   },
   "v2": {
-    "versionCode": 77,
-    "versionName": "2.37",
-    "apkUrl": "https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.67-v2.37/KOBACINE-V2.apk",
-    "sha256": "982b9fbc110ea17de8e912c93a005da25ef42445678b402405b461bf441fed32",
-    "tamanho": 24230119,
-    "changelog": "• Aviso na cartinha: selinho quando tiver versão nova esperando\n• Correções e melhorias de estabilidade",
+    "versionCode": 78,
+    "versionName": "2.38",
+    "apkUrl": "https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.68-v2.38/KOBACINE-V2.apk",
+    "sha256": "dbd7f007df78ef0517d07d703047376f628e18d47e4d0fa6712f576f1a933f2b",
+    "tamanho": 25048234,
+    "changelog": "• Aviso de atualização cabendo na tela, com os botões sempre visíveis e texto rolável\n• Cartinhas lidas viram envelopinho aberto\n• Correções e melhorias de estabilidade",
     "obrigatoria": false
   }
 }
