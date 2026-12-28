@@ -1,6 +1,23 @@
 {
-  "version": "1.0.0",
-  "versionCode": 1,
-  "apkUrl": "",
-  "notes": "Primeira versão"
+  "v1": {
+    "versionCode": 76,
+    "versionName": "1.66",
+    "apkUrl": "https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.66-v2.36/KOBACINE-V1.a
+pk",
+    "sha256": "f9ebbc273244b13407a30b244c1d71f4c46839bbf4ac9b587c7ddb166cc46854",
+    "tamanho": 24388559,
+    "changelog": "• Atualizador remoto: o app avisa sozinho quando sair versão 
+nova\n• Correções e melhorias de estabilidade",
+    "obrigatoria": false
+  },
+  "v2": {
+    "versionCode": 76,
+    "versionName": "2.36",
+    "apkUrl": 
+"https://github.com/helio91628590-netizen/kobacine-updates/releases/download/v1.66-v2.36/KOBACINE-V2.apk",
+    "sha256": "4230debac4ee91f0eeb6c7815170f6fe8c7fbf28fe4b5c2efc0b002b7dbfd1ce",
+    "tamanho": 24388527,
+    "changelog": "• Atualizador remoto: o app avisa sozinho quando sair versão nova\n• Correções e melhorias de estabilidade",
+    "obrigatoria": false
+  }
 }
